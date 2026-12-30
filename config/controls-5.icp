@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "name": "Drunken Goddess",
+  "cursorSpeed": 1,
+  "elements": [
+    {
+      "type": "STICK",
+      "shape": "CIRCLE",
+      "bindings": [
+        "KEY_W",
+        "KEY_D",
+        "KEY_S",
+        "KEY_A"
+      ],
+      "scale": 1.15,
+      "x": 0.13,
+      "y": 0.72,
+      "toggleSwitch": false,
+      "text": "",
+      "iconId": 0
+    },
+    {
+      "type": "BUTTON",
+      "shape": "CIRCLE",
+      "bindings": [
+        "KEY_E",
+        "NONE",
+        "NONE",
+        "NONE"
+      ],
+      "scale": 1.86,
+      "x": 0.87,
+      "y": 0.72,
+      "toggleSwitch": false,
+      "text": "E",
+      "iconId": 0
+    }
+  ]
+}
