@@ -11,6 +11,16 @@ Winlator Ludashi уже встроен и настроится при перво
 - Чит-панель на русском языке. Сюжет игры сохранён без изменений.
 - Четыре заставки с Фамм. При каждом запуске игра случайно выбирает одну из них.
 
+## Интерфейс на Android
+
+Нажмите на изображение, чтобы открыть его в полном размере.
+
+| Сенсорное управление | Клавиши F1–F12 |
+| :---: | :---: |
+| [![Стик, кнопка E и диалог с Фамм][gameplay]][gameplay] | [![Раскрытый ряд Fn с закреплённой F1][keys]][keys] |
+| **Начало раунда** | **Загрузка игры** |
+| [![Выбор напитков и бонусы раунда][round]][round] | [![Заставка с Фамм и кнопкой «Пропустить»][loading]][loading] |
+
 ## Установка и первый запуск
 
 1. Скачайте `DrunkenGoddessReflux-5.0.3-RU-CheatMenu-GVH.apk` **(1,88 ГБ)** из раздела **Releases** и установите его.
@@ -45,5 +55,9 @@ Winlator Ludashi уже встроен и настроится при перво
 
 **SHA-256 APK** `1c04e9a3e78a29a6d8151a54284bf28b2f937a27f09c4f63b47277a2f96121c5`
 
+[gameplay]: docs/screenshots/gameplay.webp
+[keys]: docs/screenshots/function-keys.webp
+[round]: docs/screenshots/round.webp
+[loading]: docs/screenshots/loading.jpg
 [voice]: https://www.playground.ru/pukey_goddes_shot_trick/file/pukey_goddess_polnaya_russkaya_ozvuchka-1899972
 [base]: https://github.com/Haicu256/drunken-goddess-reflux-ludashi-android
