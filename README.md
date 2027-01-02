@@ -55,6 +55,8 @@ Winlator Ludashi уже встроен и настроится при перво
 
 **SHA-256 APK** `1c04e9a3e78a29a6d8151a54284bf28b2f937a27f09c4f63b47277a2f96121c5`
 
+[![Угостить автора сборки кофе](docs/coffee.svg)](https://pay.cloudtips.ru/p/2b3bdcf7)
+
 [gameplay]: docs/screenshots/gameplay.webp
 [keys]: docs/screenshots/function-keys.webp
 [round]: docs/screenshots/round.webp
